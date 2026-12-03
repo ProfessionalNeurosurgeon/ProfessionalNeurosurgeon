@@ -7,6 +7,8 @@
 <p align="center">
   <p align="center">
  <img width="107" height="64" alt="image" src="https://github.com/user-attachments/assets/b9bd12b1-ccc1-4d3d-8afb-43dd2d474556" /> <img width="107" height="64" alt="image" src="https://github.com/user-attachments/assets/0e4380bf-452c-42c4-a4a9-f75f525e5179" /> <img width="107" height="64" alt="image" src="https://github.com/user-attachments/assets/8432e117-3044-4e67-b4e7-595c4e9a8b46" /> <img width="107" height="64" alt="image" src="https://github.com/user-attachments/assets/72bf814e-8f3a-4700-b9fe-0f212a19ce13" /> <img width="107" height="64" alt="image" src="https://github.com/user-attachments/assets/41f5a8fa-88f2-4120-b392-e29e3d7ff5c2" /> <img width="107" height="64" alt="image" src="https://github.com/user-attachments/assets/f58fc16f-2809-4d16-b4d8-ef91cf97fc07" /> <img width="107" height="64" alt="image" src="https://github.com/user-attachments/assets/5269ffb1-043b-4874-9082-e4ee7eb1e462" />
+    <p align="center">
+     <a href="https://rentry.co/fakers">Rentry</a>  <a href="https://moegap.atabook.org">Sign Ata</a>  <a href="https://lucalva.straw.page">Strawpage</a> 
 <p align="center"> Professional and certified Neurosurgeon, read more for my services
   <details>
 <summary>About me</summary>
